@@ -181,6 +181,28 @@ function generatePrintPlanText(
     );
   }
 
+  lines.push(
+    '--------------------------------------------------------------------',
+    isEn
+      ? 'DISCLAIMER (PRINT & USE AT YOUR OWN RISK)'
+      : 'ANSVARSFRASKRIVELSE (PRINT & BRUG PÅ EGET ANSVAR)',
+    '--------------------------------------------------------------------',
+    ...(isEn
+      ? [
+          '  All STL, 3MF and FreeCAD files are provided "AS IS" under the MIT License',
+          '  without warranty of any kind. Always verify layer previews in your slicer',
+          '  before printing. The author assumes no liability for failed prints,',
+          '  filament usage, printer damage, load capacity, or any other damages.',
+        ]
+      : [
+          '  Alle STL-, 3MF- og FreeCAD-filer leveres "som de er" (MIT-licens) uden',
+          '  garanti. Kontroller altid lag-preview i din slicer inden print. Der',
+          '  patages intet ansvar for fejlprint, spildt filament, printerskader,',
+          '  baereevne eller ovrige skader pa udstyr, personer eller ejendom.',
+        ]),
+    '',
+  );
+
   return lines.join('\n');
 }
 

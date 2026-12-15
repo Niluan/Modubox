@@ -200,8 +200,12 @@ Se den komplette trin-for-trin vejledning i **[`GITHUB_HOSTING_GUIDE.md`](GITHUB
 
 ---
 
-## Licens & Uafhængighedserklæring / License & Trademark Notice
+## Licens, Ansvarsfraskrivelse & Varemærker / License, Disclaimer & Trademarks
 
 - **Licens / License:** Udgivet under **[MIT-licensen](LICENSE)** — 100 % gratis og open-source. Al kildekode og alle parametriske 3D-modeller i dette repository er skrevet fra bunden uden kopierede tredjeparts-STL- eller CAD-filer.
+- **Ansvarsfraskrivelse (Print på eget ansvar) / Disclaimer (Print at Your Own Risk):**
+  - Alle genererede 3D-modeller (`.STL`, `.3MF`, `.FCMacro`), slicer-profiler, mål og monteringsvejledninger leveres **"som de er" (AS IS)** uden nogen form for garanti.
+  - Al 3D-printning, slicing, samling, væg-/SKÅDIS-montering og brug sker **100 % på eget ansvar**. Kontrollér altid lag-preview i din slicer (f.eks. OrcaSlicer / Bambu Studio) og testprint gerne den 15-min Tolerance-testbrik før større print.
+  - Ophavsmanden og bidragyderne påtager sig intet ansvar for fejlprint, spildt filament, printerskader, tolerancer/pasform, bæreevne eller skader på personer, værktøj eller ejendom.
 - **Gridfinity:** Kompatibel med den åbne Gridfinity-standard (42 mm gitter, oprindeligt skabt af Zack Freedman under MIT-licens).
 - **Varemærker / Trademarks:** ModuBox Studio er et uafhængigt, ikke-kommercielt open-source projekt. Enhver reference til tredjepartsprodukter eller -mærker (såsom Bambu Lab®, IKEA SKÅDIS®, OrcaSlicer, PrusaSlicer, FreeCAD m.fl.) angiver udelukkende fysisk printplade- eller monteringskompatibilitet og indebærer ingen tilknytning, sponsorering eller godkendelse fra de respektive rettighedshavere.

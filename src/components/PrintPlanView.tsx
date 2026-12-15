@@ -1658,6 +1658,17 @@ export const PrintPlanView: React.FC<PrintPlanViewProps> = ({
             })}
           </div>
         </div>
+
+        {/* Print-at-Your-Own-Risk Disclaimer */}
+        <div className="rounded-xl border border-stone-200 bg-white/80 px-4 py-3 text-[11px] leading-relaxed text-stone-500">
+          <strong className="text-stone-700">
+            {tr('Ansvarsfraskrivelse (Print på eget ansvar):', 'Disclaimer (Print at Your Own Risk):')}
+          </strong>{' '}
+          {tr(
+            'Alle .STL-, .3MF- og FreeCAD-filer genereres og udleveres "som de er" (MIT-licens) uden garanti. Kontrollér altid slicer-preview og lag før print, og brug gerne Tolerance-testbrikken. Al 3D-printning, montering og brug sker på eget ansvar — intet ansvar påtages for fejlprint, filamentforbrug, printerskader, bæreevne eller øvrige skader.',
+            'All .STL, .3MF and FreeCAD files are provided "AS IS" (MIT License) without warranty. Always inspect your slicer preview before printing and test-print the Tolerance Kit first. All 3D printing, assembly and use are at your own risk — no liability is assumed for failed prints, wasted filament, printer damage, load capacity or any other damages.',
+          )}
+        </div>
       </div>
 
       {/* Individual 3D STL Part Inspector Modal */}

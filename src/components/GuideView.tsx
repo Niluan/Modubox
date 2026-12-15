@@ -824,15 +824,26 @@ git push -u origin main`}
           </div>
         )}
 
-        {/* Independent Open-Source License & Trademark Notice */}
-        <div className="rounded-xl border border-stone-200 bg-white/80 px-4 py-3 text-[11px] leading-relaxed text-stone-500">
-          <strong className="text-stone-700">
-            {tr('MIT Open-Source & Varemærke-oplysning:', 'MIT Open-Source & Trademark Notice:')}
-          </strong>{' '}
-          {tr(
-            'ModuBox Studio er et 100 % uafhængigt, gratis open-source projekt (MIT-licens), hvor al kode og parametrisk 3D-geometri er bygget fra bunden. Gridfinity er en åben community-standard (42 mm gitter). Enhver nævnelse af tredjepartsmærker (f.eks. Bambu Lab®, IKEA SKÅDIS®, OrcaSlicer, PrusaSlicer, FreeCAD) angiver udelukkende fysisk kompatibilitet og indebærer ingen tilknytning eller godkendelse.',
-            'ModuBox Studio is a 100% independent, free open-source project (MIT License) with all code and parametric 3D geometry written from scratch. Gridfinity is an open community standard (42 mm grid). Any mention of third-party brands (such as Bambu Lab®, IKEA SKÅDIS®, OrcaSlicer, PrusaSlicer, FreeCAD) is strictly for physical compatibility reference and implies no affiliation or endorsement.',
-          )}
+        {/* Independent Open-Source License, Print-at-Your-Own-Risk Disclaimer & Trademark Notice */}
+        <div className="space-y-2 rounded-xl border border-stone-200 bg-white/80 px-4 py-3 text-[11px] leading-relaxed text-stone-500">
+          <p>
+            <strong className="text-stone-700">
+              {tr('Ansvarsfraskrivelse (Print på eget ansvar):', 'Disclaimer (Print & Use at Your Own Risk):')}
+            </strong>{' '}
+            {tr(
+              'Alle genererede 3D-filer (.STL, .3MF, .FCMacro), slicer-anbefalinger og monteringsvejledninger leveres "som de er" (AS IS) uden nogen form for garanti. Al 3D-printning, slicing, væg-/SKÅDIS-montering og belastning af håndtag/beslag sker udelukkende på eget ansvar — tjek altid lag-preview i din slicer og print gerne Tolerance-testbrikken før store print. Ophavsmanden fraskriver sig ethvert ansvar for fejlprint, spildt filament, printerskader, pasform, bæreevne eller skader på personer, værktøj eller ejendom.',
+              'All generated 3D files (.STL, .3MF, .FCMacro), slicer recommendations and assembly guides are provided "AS IS" without warranty of any kind. All 3D printing, slicing, wall/SKÅDIS mounting and loading of handles/brackets are strictly at your own risk — always inspect the layer preview in your slicer and print the Tolerance Test Kit before large prints. The author and contributors disclaim all liability for failed prints, wasted filament, printer damage, fit/tolerances, load capacity, or damage to persons, tools or property.',
+            )}
+          </p>
+          <p>
+            <strong className="text-stone-700">
+              {tr('MIT Open-Source & Varemærke-oplysning:', 'MIT Open-Source & Trademark Notice:')}
+            </strong>{' '}
+            {tr(
+              'ModuBox Studio er et 100 % uafhængigt, gratis open-source projekt (MIT-licens), hvor al kode og parametrisk 3D-geometri er bygget fra bunden. Gridfinity er en åben community-standard (42 mm gitter). Enhver nævnelse af tredjepartsmærker (f.eks. Bambu Lab®, IKEA SKÅDIS®, OrcaSlicer, PrusaSlicer, FreeCAD) angiver udelukkende fysisk kompatibilitet og indebærer ingen tilknytning eller godkendelse.',
+              'ModuBox Studio is a 100% independent, free open-source project (MIT License) with all code and parametric 3D geometry written from scratch. Gridfinity is an open community standard (42 mm grid). Any mention of third-party brands (such as Bambu Lab®, IKEA SKÅDIS®, OrcaSlicer, PrusaSlicer, FreeCAD) is strictly for physical compatibility reference and implies no affiliation or endorsement.',
+            )}
+          </p>
         </div>
       </div>
     </div>
