@@ -1,21 +1,27 @@
-# ModuBox Studio — Print-, Samle- & Brugervejledning
+# ModuBox Studio
 
-**ModuBox Studio** er et 100 % gratis, open-source og modulært 3D-printbart opbevaringssystem med fuld **Gridfinity**-kompatibilitet, **0 supports** på samtlige STL-filer og **100 % limfri samling** (kun klik-samlinger, T-svalehaler og få standard M3-skruer).
+[![Live App](https://img.shields.io/badge/Launch-ModuBox%20Studio-ea580c?style=for-the-badge)](https://niluan.github.io/Modubox/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](LICENSE)
 
-Alle STL-filer eksporteres **færdigroteret i den optimale print-orientering** til Textured PEI-plade (f.eks. **Bambu Lab P2S**, P1S, X1C, A1, Prusa MK4 m.fl.) i **OrcaSlicer** eller **Bambu Studio**.
+> **👉 Åbn webappen direkte i browseren (intet skal installeres):** **[https://niluan.github.io/Modubox/](https://niluan.github.io/Modubox/)**
+> *(Supports **English & Danish** — auto-detected from your browser language with a `DA / EN` switcher in the top bar.)*
+
+**ModuBox Studio** er et 100 % gratis, open-source og modulært 3D-printbart opbevaringssystem med fuld **Gridfinity**-kompatibilitet, **0 supports** på samtlige modeller, **100 % limfri samling** (klik-samlinger, T-svalehaler & standard M3-skruer) samt eksport til færdige **multi-plate `.3MF`-projekter** (sorteret efter farve eller type), **`.STL`** og parametriske **FreeCAD `.FCMacro`**-filer.
+
+Alle eksporterede filer er **færdigroteret i den optimale print-orientering** til Textured PEI-plade (f.eks. **Bambu Lab P2S**, P1S, X1C, A1, A1 Mini, Prusa MK4 m.fl.) i **OrcaSlicer** eller **Bambu Studio**.
+
+### English Quick Overview
+- **Live Browser Configurator:** [https://niluan.github.io/Modubox/](https://niluan.github.io/Modubox/) — runs 100% locally in your browser (nothing uploaded to servers).
+- **Zero Supports & Zero Glue:** All 3D parts print flat with ≤ 45° overhangs and assemble via snap-fits, dovetails, and standard M3×8 / M3×16 screws.
+- **Bambu Studio / OrcaSlicer Ready (`.3MF`):** Export named build plates sorted either **By Color** (monochrome plates, zero AMS purge waste) or **By Type** (shells → drawers → Gridfinity → hardware).
+- **1 kg Filament Drybox (`L` = 2× 1 kg · `XL` = 3× 1 kg):** Airtight drybox with AMS-style 608ZZ bottom rollers (or Ø16 mm aluminum tube), perforated silica-gel lid, printable TPU 95A gasket, PC4-M10 fittings & hygrometer.
+- **Gridfinity Studio, 3D Nameplates & 15-Min Tolerance Test Kit** built right into the web app.
 
 ---
 
-## 1. Demo-videoer af alle bevægelige dele
+## 1. Interaktive Demo-videoer (11 klip)
 
-Alle 4 HD-videoer ligger i `public/` og kan også afspilles direkte inde i webappen via knappen **Demo-videoer** i topbaren:
-
-| # | Video | Hvad videoen gennemgår |
-|---|---|---|
-| **1** | [`public/modubox_laasesystem_demo.mp4`](public/modubox_laasesystem_demo.mp4) | **Stabel- & Skuffelås:** 45° drop-and-slide svalehaler mellem kasser, skjult `BundKlikLaas` (0 udvendige beslag), 2 små kasser på 1 stor samt Tryk-ind-og-drej skuffelås. |
-| **2** | [`public/modubox_skinnesystem_demo.mp4`](public/modubox_skinnesystem_demo.mp4) | **2-delt Guide Rail:** Hvid ydre skinne-kanal, mørk indre teleskop-stang (`0,30 mm` frigang pr. side), `+2,4 mm` frit løft over bunden og orange slids-stopper. |
-| **3** | [`public/modubox_facade_laas_samling_demo.mp4`](public/modubox_facade_laas_samling_demo.mp4) | **Limfri Facade, M3×8 Lås & Navneskilt:** Klik-på facade på lodrette T-svalehaler, 2-delt drejelås låst med `1× M3×8 mm` skrue samt 3-sidet top-load U-sliske til `42×12 mm` navneskilt. |
-| **4** | [`public/modubox_vippe_sortiment_spole_demo.mp4`](public/modubox_vippe_sortiment_spole_demo.mp4) | **Vippe-skuffe, Sortimentskasse, Kabelspole & Bærehåndtag:** 27,5° vippebue, klart støvlåg + front-hasper, aftagelig Ø17 mm spole-aksel samt centreret bærehåndtag med `2× M3×16 mm` skruer nedefra. |
+Webappen indeholder **11 dedikerede HD-videoklip** under fanen **Videoer / Videos** på [https://niluan.github.io/Modubox/#videoer](https://niluan.github.io/Modubox/#videoer), som gennemgår samtlige bevægelige dele: stabel-lås, 2-delt Guide Rail, T-svalehale-facade, M3×8 tryk-ind-og-drej skuffelås, navneskilt-sliske, vippe-skuffe, sortimentskasse, kabelspole, bærehåndtag, væg-/SKÅDIS-beslag samt 1 kg Filament Drybox.
 
 ---
 
@@ -44,7 +50,6 @@ For det bedste, mest holdbare og glidende resultat på en Bambu Lab P2S anbefale
   - `ModuBox_BundKlikLaas.stl` *(fjedrende klik-arm + side-modhager)*.
   - `ModuBox_*_TeleskopSkinne.stl`, `ModuBox_*_YdreSkinneKanal.stl` og `ModuBox_SkinneKlikStop.stl` *(lavere friktion og mere slidstærkt udtræk)*.
   - `ModuBox_*_Baerehaandtag.stl` *(PETG eller PLA+ med 4 vægge til tunge værktøjskasser)*.
-  - `ModuBox_*_KlartStøvlaag.stl` *(transparent PETG/PC eller skåret i 3 mm akryl)*.
 
 ---
 
@@ -170,33 +175,28 @@ Begge vægsystemer bruger vores nøjagtigt samme **45° top-svalehaler + `BundKl
 
 ## 6. Fejlfinding & Kalibrering
 
+- **15-min Tolerance-testbrik:** Print gerne kalibreringssættet (`ModuBox_ToleranceTestPlade` + `ModuBox_ToleranceTestStik`, ~16 g) fra fanen **Printplan & STL** før dit første store kasseprint for at tjekke alle pasformer på din printer.
 - **Skinner eller T-svalehaler går stramt på første print:**
   - Tjek at **Elephant Foot Compensation** står på `0,15 mm` i OrcaSlicer.
   - Kør evt. en hurtig **Flow Rate-kalibrering** på dit filament (overekstrudering på +3–5 % gør `0,20–0,30 mm` frigange stramme).
   - I nødstilfælde kan du sætte **XY Hole Compensation** til `+0,05 mm` eller åbne delens `.FCMacro` i **FreeCAD 1.0+** og justere tolerance-konstanten øverst i filen.
-- **Vil du kontrollere alle tolerancer automatisk?**
-  ```bash
-  node scripts/audit-tolerances.mjs
-  ```
 
 ---
 
-## 7. Lokal udvikling & Gratis hosting på GitHub Pages
+<details>
+<summary><strong>For udviklere / For Developers (kør kildekoden lokalt)</strong></summary>
 
-### Kør lokalt
 ```bash
 npm install
 npm run dev
 ```
 
-### Host gratis på GitHub Pages (3 hurtige trin)
-Projektet er allerede konfigureret med `.gitignore`, relative stier (`base: './'` i `vite.config.ts`) og en færdig GitHub Actions-fil i [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+Automatisk tolerance-tjek:
+```bash
+node scripts/audit-tolerances.mjs
+```
 
-Se den komplette trin-for-trin vejledning i **[`GITHUB_HOSTING_GUIDE.md`](GITHUB_HOSTING_GUIDE.md)** (både med terminal og med GitHub Desktop), eller kort fortalt:
-
-1. Opret et nyt **Public** repository på GitHub (f.eks. `modubox-studio`) og push denne mappe til `main`.
-2. Gå ind på dit repo → **Settings → Pages → Build and deployment → Source** og vælg **GitHub Actions**.
-3. Efter ca. 1 minut er din egen live udgave af ModuBox Studio klar på `https://<dit-brugernavn>.github.io/modubox-studio/`!
+</details>
 
 ---
 
