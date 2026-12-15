@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "description": "Verificerede, fysisk testprintede FreeCAD STL-bodyer til ModuBox Studio. Læg dine eksporterede .stl-filer fra FreeCAD her i public/cad/ og registrer dem under 'files' herunder.",
+  "coordinateConvention": {
+    "units": "mm",
+    "upAxis": "Z",
+    "originXY": "centered",
+    "originZ": "bottom_at_zero",
+    "frontDirection": "-Y (FreeCAD standard Front View)"
+  },
+  "files": {}
+}
